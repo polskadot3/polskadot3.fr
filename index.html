@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixel &amp; Pinceau - blog d'art et de culture pop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site">
+
+  <!-- ===== BANNIÈRE ===== -->
+  <div id="banniere">
+    <h1>~*~ Pixel &amp; Pinceau ~*~</h1>
+    <p class="slogan">Critiques d'art, analyses &amp; culture pop. Le tout fait maison !</p>
+  </div>
+
+  <div class="defile">
+    <marquee scrollamount="4">&gt;&gt;&gt; Bienvenue sur mon blog !!! Nouvel article en ligne : va lire la critique du moment &lt;&lt;&lt; Merci de ta visite, n'oublie pas de revenir ! &lt;&lt;&lt;</marquee>
+  </div>
+
+  <!-- ===== MENU ===== -->
+  <div id="nav">
+    <a href="index.html">Accueil</a>
+    <a href="articles.html">Tous les articles</a>
+    <a href="apropos.html">À propos</a>
+    <a href="liens.html">Liens</a>
+  </div>
+
+  <div id="colonnes">
+
+    <!-- ===== BARRE LATÉRALE ===== -->
+    <div id="barre">
+
+      <div class="cadre">
+        <h3 class="titre-cadre">Catégories</h3>
+        <div class="interieur">
+          <ul>
+            <li><a href="articles.html">Art &amp; analyse</a></li>
+            <li><a href="articles.html">Culture pop</a></li>
+            <li><a href="articles.html">Coups de cœur</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cadre">
+        <h3 class="titre-cadre">Visiteurs</h3>
+        <div class="interieur" style="text-align:center;">
+          <span class="compteur" id="compteur">000042</span>
+          <p style="font-size:10px;margin:4px 0 0;">visiteurs depuis ce navigateur ;)</p>
+        </div>
+      </div>
+
+      <div class="cadre">
+        <h3 class="titre-cadre">Humeur du jour</h3>
+        <div class="interieur">
+          <p style="margin:0;">Écoute : une playlist nostalgique<br>
+          Lecture : un catalogue d'expo<br>
+          Humeur : créative</p>
+          <!-- Change ces trois lignes quand tu veux ! -->
+        </div>
+      </div>
+
+      <div class="cadre">
+        <h3 class="titre-cadre">Boutons</h3>
+        <div class="interieur">
+          <a class="bouton88" href="#">100% FAIT MAIN</a>
+          <a class="bouton88 b2" href="#">ART &amp; POP</a>
+          <a class="bouton88 b3" href="#">800x600</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ===== CONTENU ===== -->
+    <div id="contenu">
+
+      <div class="cadre">
+        <h2>Dernières publications</h2>
+        <div class="interieur">
+
+          <!-- COPIE-COLLE UN BLOC "article-resume" POUR CHAQUE NOUVEL ARTICLE -->
+          <div class="article-resume">
+            <h3><a href="articles/exemple-art.html">Exemple : un tableau, un regard</a> <span class="nouveau">NEW!</span></h3>
+            <div class="meta">Publié le 13/12/2026 | <span class="etiquette">Art</span></div>
+            <p>Un article d'exemple pour te montrer à quoi ressemble une critique d'art sur le site. Remplace-le par ton premier vrai texte...</p>
+            <a href="articles/exemple-art.html">&gt;&gt; Lire la suite</a>
+          </div>
+
+          <div class="article-resume">
+            <h3><a href="articles/exemple-pop.html">Exemple : pourquoi la nostalgie nous obsède</a></h3>
+            <div class="meta">Publié le 12/12/2026 | <span class="etiquette pop">Culture pop</span></div>
+            <p>Un second article d'exemple, côté culture populaire. Tu peux parler de séries, de musique, de jeux vidéo, de cinéma...</p>
+            <a href="articles/exemple-pop.html">&gt;&gt; Lire la suite</a>
+          </div>
+
+        </div>
+      </div>
+
+      <hr class="arc-en-ciel">
+
+      <div class="cadre">
+        <h2>Bienvenue !</h2>
+        <div class="interieur">
+          <p>Salut et bienvenue sur mon petit coin de web ! Ici, je parle d'art, de ce qu'il raconte, et de tout ce qui fait la culture populaire. Installe-toi, fais comme chez toi.</p>
+          <p style="font-size:11px;color:#666;">Ce site est optimisé pour tous les navigateurs (même Netscape Navigator, promis).</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div id="pied">
+    &copy; 2026 Pixel &amp; Pinceau - Tous droits réservés (sauf ceux que j'ai oubliés)<br>
+    Fait avec amour, du HTML et beaucoup trop de café.
+  </div>
+
+</div>
+
+<script>
+  // Compteur purement décoratif : il compte les visites faites depuis CE navigateur.
+  // (Un vrai compteur global demande un service externe.)
+  try {
+    var n = parseInt(localStorage.getItem("visites") || "41", 10) + 1;
+    localStorage.setItem("visites", n);
+    document.getElementById("compteur").textContent = ("000000" + n).slice(-6);
+  } catch (e) {}
+</script>
+</body>
+</html>

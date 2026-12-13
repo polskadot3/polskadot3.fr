@@ -1,0 +1,246 @@
+/* ==========================================================
+   PIXEL & PINCEAU - feuille de style rétro (2000-2010)
+   Tu peux changer les couleurs ici, dans la section :root
+   ========================================================== */
+
+:root {
+  --fond-page: #2b1a4a;        /* violet foncé autour du site */
+  --fond-motif-1: #3a2460;
+  --fond-motif-2: #2b1a4a;
+  --papier: #fffbe6;           /* fond des cadres */
+  --bordure: #000000;
+  --accent: #ff3399;           /* rose flashy */
+  --accent-2: #00ccff;         /* cyan */
+  --accent-3: #ffcc00;         /* jaune */
+  --lien: #0000ee;
+  --lien-visite: #551a8b;
+  --texte: #111111;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 12px;
+  color: var(--texte);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  background-color: var(--fond-page);
+  /* motif en damier façon fond d'écran de l'époque */
+  background-image:
+    linear-gradient(45deg, var(--fond-motif-1) 25%, transparent 25%, transparent 75%, var(--fond-motif-1) 75%),
+    linear-gradient(45deg, var(--fond-motif-1) 25%, transparent 25%, transparent 75%, var(--fond-motif-1) 75%);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+a { color: var(--lien); text-decoration: underline; }
+a:visited { color: var(--lien-visite); }
+a:hover { color: var(--accent); background: var(--accent-3); }
+
+/* ----- Conteneur principal ----- */
+#site {
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--papier);
+  border: 3px solid var(--bordure);
+  box-shadow: 6px 6px 0 #000;
+}
+
+/* ----- Bannière ----- */
+#banniere {
+  text-align: center;
+  padding: 18px 10px;
+  color: #fff;
+  border-bottom: 3px solid var(--bordure);
+  background: linear-gradient(180deg, #ff3399 0%, #9933ff 55%, #3300cc 100%);
+}
+#banniere h1 {
+  margin: 0;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  font-size: 38px;
+  letter-spacing: 2px;
+  text-shadow: 3px 3px 0 #000, -1px -1px 0 #000;
+}
+#banniere .slogan {
+  margin: 6px 0 0;
+  font-family: "Times New Roman", Times, serif;
+  font-style: italic;
+  font-size: 16px;
+  text-shadow: 1px 1px 0 #000;
+}
+
+/* texte défilant */
+.defile {
+  background: #000;
+  color: var(--accent-3);
+  font-family: "Courier New", Courier, monospace;
+  padding: 3px 0;
+  border-bottom: 3px solid var(--bordure);
+}
+
+/* ----- Navigation horizontale ----- */
+#nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px;
+  background: var(--accent-2);
+  border-bottom: 3px solid var(--bordure);
+}
+#nav a {
+  display: inline-block;
+  padding: 3px 12px;
+  background: #eee;
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+  border: 2px outset #fff;
+}
+#nav a:hover { background: var(--accent-3); border-style: inset; }
+
+/* ----- Mise en page 2 colonnes ----- */
+#colonnes {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  align-items: flex-start;
+}
+#barre { width: 220px; flex-shrink: 0; }
+#contenu { flex: 1; min-width: 0; }
+
+/* ----- Cadres ----- */
+.cadre {
+  background: #fff;
+  border: 2px solid var(--bordure);
+  margin-bottom: 12px;
+  box-shadow: 3px 3px 0 #000;
+}
+.cadre h2, .cadre h3.titre-cadre {
+  margin: 0;
+  padding: 3px 8px;
+  font-size: 13px;
+  color: #fff;
+  background: linear-gradient(90deg, #000080, #1084d0);
+  font-family: Verdana, sans-serif;
+}
+.cadre .interieur { padding: 8px 10px; }
+.cadre ul { margin: 0; padding-left: 18px; }
+
+/* ----- Articles (page d'accueil) ----- */
+.article-resume { border-bottom: 1px dashed #999; padding-bottom: 10px; margin-bottom: 10px; }
+.article-resume:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+.article-resume h3 {
+  margin: 0 0 2px;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 17px;
+  color: var(--accent);
+}
+.meta { font-size: 11px; color: #666; margin-bottom: 6px; }
+.etiquette {
+  display: inline-block;
+  padding: 0 6px;
+  font-size: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #000;
+  background: var(--accent-3);
+  border: 1px solid #000;
+}
+.etiquette.pop { background: var(--accent-2); }
+
+/* ----- Page article ----- */
+.article h1 {
+  margin: 0 0 4px;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 26px;
+  color: var(--accent);
+  text-shadow: 1px 1px 0 #000;
+}
+.article h2 {
+  margin: 18px 0 6px;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: 18px;
+  border-bottom: 2px dotted var(--accent);
+}
+.article p { margin: 0 0 10px; text-align: justify; }
+.article blockquote {
+  margin: 10px 0;
+  padding: 6px 12px;
+  background: #ffe6f2;
+  border-left: 5px solid var(--accent);
+  font-style: italic;
+}
+.article figure { margin: 12px auto; text-align: center; }
+.article figure img { max-width: 100%; height: auto; border: 3px ridge #888; padding: 3px; background: #fff; }
+.article figcaption { font-size: 11px; color: #555; font-style: italic; }
+.note-finale {
+  margin-top: 14px;
+  padding: 8px;
+  background: #ffffcc;
+  border: 2px dashed #cc9900;
+}
+
+/* ----- Boutons 88x31 ----- */
+.bouton88 {
+  display: block;
+  width: 88px;
+  height: 31px;
+  line-height: 27px;
+  margin: 0 auto 6px;
+  text-align: center;
+  font: bold 10px Verdana, sans-serif;
+  color: #fff;
+  text-decoration: none;
+  border: 2px outset #ccc;
+  background: linear-gradient(180deg, #666, #111);
+}
+.bouton88.b2 { background: linear-gradient(180deg, #ff66b2, #990066); }
+.bouton88.b3 { background: linear-gradient(180deg, #66ccff, #003399); }
+
+/* ----- Compteur ----- */
+.compteur {
+  display: inline-block;
+  padding: 2px 6px;
+  background: #000;
+  color: #00ff00;
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  letter-spacing: 3px;
+  border: 2px inset #888;
+}
+
+/* ----- Pied de page ----- */
+#pied {
+  text-align: center;
+  padding: 10px;
+  font-size: 11px;
+  border-top: 3px solid var(--bordure);
+  background: #ddd;
+}
+
+/* ----- GIF animé "NEW" (clignotement CSS) ----- */
+.nouveau {
+  color: #fff;
+  background: red;
+  padding: 0 4px;
+  font-size: 10px;
+  font-weight: bold;
+  animation: clignote 1s steps(2, start) infinite;
+}
+@keyframes clignote { to { visibility: hidden; } }
+
+hr.arc-en-ciel {
+  height: 4px;
+  border: 0;
+  background: linear-gradient(90deg, red, orange, yellow, green, cyan, blue, violet);
+}
+
+/* ----- Mobile ----- */
+@media (max-width: 700px) {
+  #colonnes { flex-direction: column; }
+  #barre { width: 100%; }
+  #banniere h1 { font-size: 28px; }
+}
